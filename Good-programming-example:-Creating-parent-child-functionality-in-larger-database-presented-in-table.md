@@ -10,6 +10,7 @@ Sequence and way to create good programming and test it on the fly for Peter.
 
 **CODE**
 2. (query)
+
 `SELECT
 p.Sogn AS pSogn, p.Aar as pAar, 
 c.Sogn AS cSogn, c.Aar as cAar
@@ -17,6 +18,7 @@ FROM ft_parents AS p RIGHT JOIN ft_children as c
 ON p.Child_id = c.Parent_id WHERE c.Sogn = 'Haderslev' And c.Aar = '1921'`
 
 3. (test.php)
+
 `<?php 
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
@@ -61,6 +63,7 @@ if ($mysqli->connect_error) {
 $mysqli->set_charset("utf8");`
 
 4. (classes.php)
+
 `<?php
 abstract class RecordTypes
 {
@@ -104,6 +107,7 @@ class Child
 }`
 
 5. (edited version of test.php)
+
 `<?php 
 require_once('data.php');
 require_once('classes.php');
@@ -151,6 +155,7 @@ endif;
 var_dump($data);`
 
 6. (canvas2.php - final UI file)
+
 `<?php require_once('dataLogic.php'); ?>
 
 <!DOCTYPE html>
