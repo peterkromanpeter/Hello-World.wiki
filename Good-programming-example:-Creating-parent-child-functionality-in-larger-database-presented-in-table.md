@@ -21,8 +21,7 @@ ON p.Child_id = c.Parent_id WHERE c.Sogn = 'Haderslev' And c.Aar = '1921'
 
 3. (test.php)
 
-`
-<?php 
+`<?php 
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
@@ -45,13 +44,11 @@ if ($results = $mysqli->query($sql)): // Execute the query
 
     endwhile;
 
-endif;
-`
+endif;`
 
 (data.php)
 
-`
-<?php 
+`<?php 
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
@@ -66,13 +63,11 @@ if ($mysqli->connect_error) {
     die(sprintf('Connect Error (%s) %s', $mysqli->connect_errno, $mysqli->connect_error));
 }
 
-$mysqli->set_charset("utf8");
-`
+$mysqli->set_charset("utf8");`
 
 4. (classes.php)
 
-`
-<?php
+`<?php
 abstract class RecordTypes
 {
     const Master = 'master';
@@ -112,13 +107,11 @@ class Child
         $this->sogn = $row->cSogn;
         $this->aar = $row->cAar;
     }
-}
-`
+}`
 
 5. (edited version of test.php)
 
-`
-<?php 
+`<?php 
 require_once('data.php');
 require_once('classes.php');
 
@@ -162,13 +155,11 @@ if ($results = $mysqli->query($sql)): // Execute the query
 
 endif;
 
-var_dump($data);
-`
+var_dump($data);`
 
 6. (canvas2.php - final UI file)
 
-`
-<?php require_once('dataLogic.php'); ?>
+`<?php require_once('dataLogic.php'); ?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -220,6 +211,5 @@ var_dump($data);
         </table>
 
     </body>
-</html>
-`
+</html>`
 
