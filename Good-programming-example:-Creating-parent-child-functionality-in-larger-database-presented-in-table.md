@@ -45,6 +45,7 @@ if ($results = $mysqli->query($sql)): // Execute the query
 endif;`
 
 (data.php)
+
 `<?php 
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
